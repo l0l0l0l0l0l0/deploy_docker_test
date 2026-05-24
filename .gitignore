@@ -1,0 +1,4 @@
+deploy/
+*.tar
+*.tar.gz
+demo-deploy.tar.gz
